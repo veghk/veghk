@@ -12,12 +12,7 @@ Software developer at **PannonPanda**. I build the data pipeline behind an energ
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-<p>
-  <img src="metrics.isocalendar.svg" alt="Isometric contribution calendar" />
-  <img src="metrics.languages.svg" alt="Most used languages" />
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/veghk/veghk/output/github-snake-dark.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/veghk/veghk/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
+  <img alt="3D contribution graph" src="profile-3d-contrib/profile-green-animate.svg" />
 </picture>
