@@ -2,7 +2,9 @@
 
 Software Developer at Panda Energy Management
 
-> Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.
+**Favourite quote:**
+
+> Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.<br>
 > (Antoine de Saint-Exupéry)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
