@@ -1,6 +1,6 @@
 ## Krisztian Vegh
 
-Software developer at **PannonPanda**. I build the data pipeline behind an energy management platform: scrapers that collect utility bills from provider portals, parsers that turn PDF invoices into structured data, and the Django backend that ties it together.
+Software developer.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
